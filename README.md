@@ -75,7 +75,7 @@ else, which is the point of casting to a speaker in another room.
 
 ## From the menu bar
 
-Point SwiftBar at the `swiftbar/` folder inside this repo (it asks on first
+Symlink `moss-cast.3s.sh` from the repo root into your SwiftBar plugin folder (set on first
 launch, or Preferences → Plugin Folder). Click the icon, pick a speaker, click
 **Stop casting** when you are done. While casting, the dropdown carries the
 speaker's volume: a level bar, **Mute**, and a **Set volume** submenu.

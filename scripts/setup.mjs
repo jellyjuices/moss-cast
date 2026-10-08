@@ -83,4 +83,4 @@ if (blockingProblems > 0) {
   console.log(`${color.red(noun)} still to fix before casting will work.\n`);
   process.exit(1);
 }
-console.log(`${color.green("Ready.")} Run ${color.bold("node scripts/start.mjs")}, or point SwiftBar's plugin folder at ${color.bold("swiftbar/")}.\n`);
+console.log(`${color.green("Ready.")} Run ${color.bold("node scripts/start.mjs")}, or symlink ${color.bold("moss-cast.3s.sh")} into your SwiftBar plugin folder.\n`);

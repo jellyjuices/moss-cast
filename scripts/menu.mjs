@@ -1,4 +1,4 @@
-// The SwiftBar dropdown. The plugin file in swiftbar/ is a wrapper around this.
+// The SwiftBar dropdown. The moss-cast.3s.sh plugin at the repo root is a wrapper around this.
 //
 // SwiftBar's format: the first line is the menu bar item, then `---`, then the
 // dropdown. Every line takes `key=value` parameters after a `|`.

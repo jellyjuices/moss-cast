@@ -20,7 +20,7 @@ while [[ -L "$SELF" ]]; do
   TARGET="$(readlink "$SELF")"
   [[ "$TARGET" == /* ]] && SELF="$TARGET" || SELF="$(dirname "$SELF")/$TARGET"
 done
-ROOT="$(cd "$(dirname "$SELF")/.." && pwd)"
+ROOT="$(cd "$(dirname "$SELF")" && pwd)"
 source "$ROOT/scripts/shell/common.sh"
 
 exec "$NODE" "$ROOT/scripts/menu.mjs"
